@@ -1,901 +1,691 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Portfolio</title>
+    <meta name="description"
+        content="Kaleab Wosinachew - Software Engineering student, aspiring Full-Stack Developer and web developer.">
 
-    <!-- Connect the CSS file -->
+    <title>Kaleab Wosinachew | Developer Portfolio</title>
+
+    <!-- Connect CSS file -->
     <link rel="stylesheet" href="Style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Navigation section -->
-    <header>
-        <nav class="navbar">
-            <h2 class="logo">My Portfolio</h2>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#journey">My Journey</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <a href="#home" class="logo">
+                KW<span>.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#journey">Journey</a>
+                <a href="#projects">Projects</a>
+                <a href="#achievements">Achievements</a>
+            </div>
+
+            <a href="#contact" class="nav-contact">
+                Let's Connect ↗
+            </a>
+
         </nav>
     </header>
 
-    <!-- Home section -->
+
     <main>
 
-        <section id="home" class="hero">
+        <!-- HERO SECTION -->
+        <section class="hero container" id="home">
+
             <div class="hero-content">
-                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-                <h1>Hello, I'm a Beginner Web Developer</h1>
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    SOFTWARE ENGINEERING STUDENT
+                </div>
 
-                <p>
-                    I'm learning how to build websites using HTML and CSS.
-                    This portfolio documents my learning journey.
+                <p class="eyebrow">HELLO, I'M KALEAB WOSINACH​​EW</p>
+
+                <h1>
+                    I BUILD
+                    <span>FOR THE</span>
+                    <span class="orange-text">DIGITAL</span>
+                    WORLD<span class="orange-text">.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Third-year Software Engineering student,
+                    learning, building and growing toward becoming
+                    a Full-Stack Developer.
                 </p>
 
-                <a href="#about" class="main-button">Learn More</a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="button button-dark">
+                        Explore My Work ↗
+                    </a>
+
+                    <a href="#about" class="button button-light">
+                        More About Me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-top">
+                    <span>INDEPENDENT LEARNER</span>
+                    <span>ETHIOPIA</span>
+                </div>
+
+                <div class="visual-center">
+                    <span class="visual-k">K</span>
+                    <span class="visual-w">W</span>
+                </div>
+
+                <div class="visual-bottom">
+                    <span>LEARN.</span>
+                    <span>BUILD.</span>
+                    <span>IMPROVE.</span>
+                </div>
+
+                <div class="visual-number">01</div>
+
+            </div>
+
+            <div class="hero-footer">
+                <span>SCROLL TO EXPLORE</span>
+                <span>01 — PORTFOLIO</span>
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section">
+            <div class="container intro-content">
+
+                <p class="section-label">01 / INTRODUCTION</p>
+
+                <h2>
+                    Curious by nature.
+                    <span>Developer by ambition.</span>
+                </h2>
+
+                <p>
+                    I believe every great developer starts with
+                    curiosity, consistency and the willingness
+                    to keep learning.
+                </p>
+
             </div>
         </section>
 
-        <!-- About section -->
-        <section id="about" class="section">
-            <h2>About Me</h2>
+
+        <!-- ABOUT ME -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <p class="section-label">02 / ABOUT ME</p>
+                <span class="section-number">A LITTLE ABOUT ME</span>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-title">
+                    <h2>
+                        Building my
+                        <span>own path</span>
+                        in technology.
+                    </h2>
+                </div>
+
+                <div class="about-description">
+
+                    <p>
+                        I'm Kaleab Wosinachew, a third-year
+                        Software Engineering student with a
+                        strong interest in web development
+                        and technology.
+                    </p>
+
+                    <p>
+                        Outside my academic studies, I'm
+                        independently developing my skills
+                        in HTML, CSS and Java while exploring
+                        the wider world of Full-Stack Development.
+                    </p>
+
+                    <p>
+                        I enjoy turning ideas into real projects,
+                        learning through practice and improving
+                        with every challenge.
+                    </p>
+
+                    <div class="about-facts">
+                        <div>
+                            <strong>03</strong>
+                            <span>YEAR STUDENT</span>
+                        </div>
+
+                        <div>
+                            <strong>02</strong>
+                            <span>COURSE CERTIFICATES</span>
+                        </div>
+
+                        <div>
+                            <strong>∞</strong>
+                            <span>THINGS TO LEARN</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="dark-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading dark-heading">
+                    <p class="section-label">03 / MY SKILLS</p>
+                    <span class="section-number">TOOLS & TECHNOLOGIES</span>
+                </div>
+
+                <h2 class="large-heading">
+                    LEARNING.
+                    <span>BUILDING.</span>
+                    IMPROVING.
+                </h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <span class="skill-number">01</span>
+                        <h3>HTML</h3>
+                        <p>
+                            Building web page structures
+                            using semantic HTML.
+                        </p>
+                        <span class="skill-status">COURSE COMPLETED</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <span class="skill-number">02</span>
+                        <h3>CSS</h3>
+                        <p>
+                            Styling websites, creating layouts
+                            and responsive designs.
+                        </p>
+                        <span class="skill-status">COURSE COMPLETED</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <span class="skill-number">03</span>
+                        <h3>JAVA</h3>
+                        <p>
+                            Developing programming knowledge
+                            and problem-solving skills.
+                        </p>
+                        <span class="skill-status">LEARNING</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <span class="skill-number">04</span>
+                        <h3>GIT & GITHUB</h3>
+                        <p>
+                            Managing code, repositories
+                            and development projects.
+                        </p>
+                        <span class="skill-status">PRACTICING</span>
+                    </div>
+
+                </div>
+
+                <div class="future-note">
+                    <span>WHAT'S NEXT?</span>
+                    <h3>JavaScript → Front-End → Full-Stack</h3>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- LEARNING JOURNEY -->
+        <section class="section container" id="journey">
+
+            <div class="section-heading">
+                <p class="section-label">04 / MY JOURNEY</p>
+                <span class="section-number">CONTINUOUS LEARNING</span>
+            </div>
+
+            <h2 class="section-title">
+                Progress is the <span>real achievement.</span>
+            </h2>
+
+            <p class="section-description">
+                Every lesson, every mistake and every project
+                is part of my development journey.
+            </p>
+
+            <div class="journey-highlight">
+
+                <div>
+                    <span class="journey-tag">CURRENT LEARNING SERIES</span>
+                    <h3>My HTML & CSS Journey</h3>
+                    <p>
+                        Documenting the process of learning
+                        web development step by step.
+                    </p>
+                </div>
+
+                <div class="journey-count">
+                    <strong>20</strong>
+                    <span>LESSON DAYS</span>
+                </div>
+
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="timeline-date">PHASE 01</span>
+                    <div>
+                        <h3>HTML Fundamentals</h3>
+                        <p>
+                            Learning page structure, headings,
+                            paragraphs, links, images, lists,
+                            forms and semantic elements.
+                        </p>
+                    </div>
+                    <span class="timeline-status">COMPLETED</span>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">PHASE 02</span>
+                    <div>
+                        <h3>CSS Fundamentals</h3>
+                        <p>
+                            Learning selectors, colors,
+                            typography, spacing, borders,
+                            positioning and layouts.
+                        </p>
+                    </div>
+                    <span class="timeline-status">COMPLETED</span>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">PHASE 03</span>
+                    <div>
+                        <h3>Advanced CSS Practice</h3>
+                        <p>
+                            Exploring Flexbox, Grid,
+                            responsive design, animations,
+                            variables and pseudo-elements.
+                        </p>
+                    </div>
+                    <span class="timeline-status">IN PROGRESS</span>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">PHASE 04</span>
+                    <div>
+                        <h3>JavaScript</h3>
+                        <p>
+                            My next planned step toward
+                            creating more interactive
+                            websites.
+                        </p>
+                    </div>
+                    <span class="timeline-status">UPCOMING</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="projects-section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">05 / SELECTED PROJECTS</p>
+                    <span class="section-number">THINGS I'VE BUILT</span>
+                </div>
+
+                <h2 class="section-title">
+                    Ideas turned into <span>projects.</span>
+                </h2>
+
+                <div class="projects-grid">
+
+                    <!-- PROJECT 1 -->
+                    <article class="project-card">
+
+                        <div class="project-image portfolio-art">
+                            <span class="art-label">01 / PERSONAL</span>
+                            <span class="art-title">MY<br>PORTFOLIO.</span>
+                            <span class="art-footer">KALEAB WOSINACH​​EW</span>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span>PERSONAL WEBSITE</span>
+                                <span>2026</span>
+                            </div>
+
+                            <h3>Personal Developer Portfolio</h3>
+
+                            <p>
+                                A personal website showcasing
+                                my skills, learning journey,
+                                projects and achievements.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+
+                            <a href="https://github.com/kaleabwosinachew-ui/1st-Portfolio-"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+                                VIEW GITHUB REPOSITORY ↗
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+                    <article class="project-card">
+
+                        <div class="project-image city-art">
+                            <span class="art-label">02 / CITY GUIDE</span>
+                            <span class="city-title">ADDIS<br>ABABA.</span>
+                            <span class="city-subtitle">
+                                DISCOVER THE CITY
+                            </span>
+                            <span class="city-decoration">AA</span>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span>WEB DEVELOPMENT</span>
+                                <span>2026</span>
+                            </div>
+
+                            <h3>Addis Ababa City Guide</h3>
+
+                            <p>
+                                A responsive hometown website
+                                exploring the city's history,
+                                culture, attractions, food
+                                and lifestyle.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>RESPONSIVE DESIGN</span>
+                            </div>
+
+                            <span class="project-link">
+                                PERSONAL WEB PROJECT
+                            </span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ACHIEVEMENTS -->
+        <section class="section container" id="achievements">
+
+            <div class="section-heading">
+                <p class="section-label">06 / ACHIEVEMENTS</p>
+                <span class="section-number">CERTIFICATES & RECOGNITION</span>
+            </div>
+
+            <h2 class="section-title">
+                Learning deserves <span>recognition.</span>
+            </h2>
+
+            <p class="section-description">
+                Certificates earned through independent
+                learning and commitment to developing
+                my technical skills.
+            </p>
+
+            <div class="certificates-grid">
+
+                <!-- HTML CERTIFICATE -->
+                <article class="certificate-card">
+
+                    <div class="certificate-image">
+                        <a href="images/html-certificate.png"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <img
+                                src="images/html-certificate.png"
+                                alt="Original Codeliber HTML course completion certificate"
+                                loading="lazy">
+
+                        </a>
+
+                        <span class="certificate-index">CERTIFICATE 01</span>
+                    </div>
+
+                    <div class="certificate-info">
+
+                        <span class="certificate-type">HTML DEVELOPMENT</span>
+
+                        <h3>HTML Course Completion</h3>
+
+                        <p>
+                            Successfully completed the HTML
+                            course using the Learn HTML
+                            mobile application.
+                        </p>
+
+                        <div class="certificate-details">
+                            <span>ISSUER</span>
+                            <strong>Codeliber</strong>
+                        </div>
+
+                        <div class="certificate-details">
+                            <span>ISSUED</span>
+                            <strong>November 02, 2026</strong>
+                        </div>
+
+                        <a href="images/html-certificate.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="certificate-link">
+                            VIEW ORIGINAL CERTIFICATE ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CSS CERTIFICATE -->
+                <article class="certificate-card">
+
+                    <div class="certificate-image">
+                        <a href="images/css-certificate.png"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <img
+                                src="images/css-certificate.png"
+                                alt="Original Codeliber CSS course completion certificate"
+                                loading="lazy">
+
+                        </a>
+
+                        <span class="certificate-index">CERTIFICATE 02</span>
+                    </div>
+
+                    <div class="certificate-info">
+
+                        <span class="certificate-type">CSS DEVELOPMENT</span>
+
+                        <h3>CSS Course Completion</h3>
+
+                        <p>
+                            Successfully completed the CSS
+                            course using the Learn CSS
+                            mobile application.
+                        </p>
+
+                        <div class="certificate-details">
+                            <span>ISSUER</span>
+                            <strong>Codeliber</strong>
+                        </div>
+
+                        <div class="certificate-details">
+                            <span>ISSUED</span>
+                            <strong>November 30, 2026</strong>
+                        </div>
+
+                        <a href="images/css-certificate.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="certificate-link">
+                            VIEW ORIGINAL CERTIFICATE ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- GOALS -->
+        <section class="goals-section">
+
+            <div class="container goals-content">
+
+                <p class="section-label">07 / THE ROAD AHEAD</p>
+
+                <h2>
+                    NOT JUST LEARNING
+                    <span>TECHNOLOGY.</span>
+                    BUILDING A FUTURE.
+                </h2>
+
+                <p>
+                    My goal is to grow into a Full-Stack Developer,
+                    create meaningful digital products and
+                    continue improving through real-world practice.
+                </p>
+
+                <a href="#contact" class="button button-orange">
+                    LET'S CONNECT ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section container contact-section" id="contact">
+
+            <div class="section-heading">
+                <p class="section-label">08 / CONTACT</p>
+                <span class="section-number">GET IN TOUCH</span>
+            </div>
+
+            <h2 class="contact-title">
+                Have an idea?
+                <span>Let's connect.</span>
+            </h2>
 
             <p>
-                I'm currently learning web development.
-                I started with HTML and now I'm improving my CSS skills.
-                I use AI tools like ChatGPT and Claude as helpers
-                while learning and practicing.
+                I'm always interested in learning,
+                building and connecting with people
+                who share an interest in technology.
             </p>
-        </section>
 
-        <!-- Learning journey -->
-        <section id="journey" class="section">
-            <h2>My Learning Journey</h2>
+            <div class="contact-links">
 
-            <div class="journey-container">
+                <a href="https://github.com/kaleabwosinachew-ui"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GITHUB ↗
+                </a>
 
-                <article class="journey-card">
-                    <h3>Day 1</h3>
-                    <p>Started learning the basic structure of HTML.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 2</h3>
-                    <p>Practiced headings, paragraphs and HTML elements.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 3</h3>
-                    <p>Learned about links, images and lists.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 4</h3>
-                    <p>Started working with CSS and page styling.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 5</h3>
-                    <p>Practiced colors, fonts, borders and spacing.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 6</h3>
-                    <p>Improved my portfolio layout and styling.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 7</h3>
-                    <p>Practiced project cards and responsive layouts.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 8</h3>
-                    <p>Improved accessibility and added an FAQ section.</p>
-                </article>
-
-                <article class="journey-card">
-                    <h3>Day 9</h3>
-                    <p>Learning Flexbox, Grid and responsive CSS design.</p>
-                </article>
+                <!-- Add your LinkedIn URL when ready -->
+                <a href="#contact">
+                    LINKEDIN — COMING SOON
+                </a>
 
             </div>
-        </section>
 
-        <!-- Skills section -->
-        <section id="skills" class="section">
-            <h2>My Skills</h2>
-
-            <div class="skills-container">
-                <div class="skill-card">
-                    <h3>HTML</h3>
-                    <p>Learning website structure and semantic elements.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>CSS</h3>
-                    <p>Practicing layouts, colors and responsive design.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>JavaScript</h3>
-                    <p>Not started yet. It's one of my future goals.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects section -->
-        <section id="projects" class="section">
-            <h2>My Projects</h2>
-
-            <div class="projects-container">
-
-                <article class="project-card">
-                    <h3>My First Website</h3>
-                    <p>
-                        My first practice website built using HTML.
-                    </p>
-                    <span>HTML</span>
-                </article>
-
-                <article class="project-card">
-                    <h3>My Portfolio</h3>
-                    <p>
-                        A personal website documenting my web development journey.
-                    </p>
-                    <span>HTML + CSS</span>
-                </article>
-
-                <article class="project-card">
-                    <h3>Future Project</h3>
-                    <p>
-                        More projects will be added as I continue learning.
-                    </p>
-                    <span>Coming Soon</span>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Goals section -->
-        <section id="goals" class="section">
-            <h2>My Goals</h2>
-
-            <ul class="goals-list">
-                <li>Improve my HTML skills.</li>
-                <li>Become better at CSS.</li>
-                <li>Learn JavaScript in the future.</li>
-                <li>Build more real-world projects.</li>
-                <li>Become a better web developer.</li>
-            </ul>
-        </section>
-
-        <!-- FAQ section -->
-        <section id="faq" class="section">
-            <h2>Frequently Asked Questions</h2>
-
-            <details>
-                <summary>What am I learning?</summary>
-                <p>I'm currently learning HTML and CSS.</p>
-            </details>
-
-            <details>
-                <summary>Have I started JavaScript?</summary>
-                <p>No. JavaScript is part of my future learning plan.</p>
-            </details>
-
-            <details>
-                <summary>Why am I building this portfolio?</summary>
-                <p>To practice, document my progress and showcase my projects.</p>
-            </details>
-        </section>
-
-        <!-- Contact section -->
-        <section id="contact" class="section">
-            <h2>Contact Me</h2>
-
-            <p>Thank you for visiting my portfolio!</p>
-
-            <a href="mailto:example@email.com" class="main-button">
-                Send Me an Email
-            </a>
         </section>
 
     </main>
-    
-<!-- Day 11: CSS Positioning -->
-<section id="positioning" class="section">
-    <h2>Today's CSS Lesson: Positioning</h2>
 
-    <p class="position-description">
-        CSS positioning controls where elements appear
-        on a webpage.
-    </p>
 
-    <div class="position-container">
+    <!-- FOOTER -->
+    <footer class="footer">
 
-        <div class="position-card">
-            <h3>Static</h3>
-            <p>The default position of HTML elements.</p>
-        </div>
+        <div class="container footer-content">
 
-        <div class="position-card relative-card">
-            <h3>Relative</h3>
-            <p>Moves an element relative to its normal position.</p>
-        </div>
-
-        <div class="position-card">
-            <h3>Absolute</h3>
-            <p>Positions an element relative to its positioned parent.</p>
-        </div>
-
-        <div class="position-card">
-            <h3>Fixed</h3>
-            <p>Keeps an element in the same place on the screen.</p>
-        </div>
-
-        <div class="position-card">
-            <h3>Sticky</h3>
-            <p>Moves normally until it reaches a specified position.</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- Day 12: Z-index lesson -->
-<section id="z-index" class="section">
-
-    <h2>Today's CSS Lesson: Z-index</h2>
-
-    <p class="z-description">
-        Z-index controls the stacking order of overlapping elements.
-        A higher z-index usually places an element in front.
-    </p>
-
-    <div class="z-demo">
-
-        <div class="z-box box-one">
-            Box 1
-        </div>
-
-        <div class="z-box box-two">
-            Box 2
-        </div>
-
-        <div class="z-box box-three">
-            Box 3
-        </div>
-
-    </div>
-
-    <p class="z-note">
-        Notice how the boxes overlap. Box 3 has the highest z-index,
-        so it appears in front.
-    </p>
-
-</section>
-
-<!-- Day 13: Overflow, Opacity and Visibility -->
-<section id="css-effects" class="section">
-
-    <h2>Today's CSS Lesson</h2>
-
-    <!-- Overflow example -->
-    <div class="effect-card">
-        <h3>1. CSS Overflow</h3>
-
-        <p>
-            Overflow controls what happens when content
-            is too large for its container.
-        </p>
-
-        <div class="overflow-demo">
-            This is an example of a container with limited height.
-            When there is too much text, the overflow property
-            controls how the extra content is displayed.
-            This paragraph is intentionally long to demonstrate
-            scrolling and hidden content.
-        </div>
-    </div>
-
-    <!-- Opacity example -->
-    <div class="effect-card">
-        <h3>2. CSS Opacity</h3>
-
-        <p>Opacity controls how transparent an element looks.</p>
-
-        <div class="opacity-container">
-            <div class="opacity-box opacity-full">
-                100% Opacity
-            </div>
-
-            <div class="opacity-box opacity-half">
-                50% Opacity
-            </div>
-
-            <div class="opacity-box opacity-low">
-                20% Opacity
-            </div>
-        </div>
-    </div>
-
-    <!-- Visibility example -->
-    <div class="effect-card">
-        <h3>3. CSS Visibility</h3>
-
-        <p>
-            Visibility controls whether an element can be seen.
-        </p>
-
-        <div class="visibility-demo">
-            <div class="visibility-box">
-                Visible element
-            </div>
-
-            <div class="visibility-box hidden-box">
-                Hidden element
-            </div>
-
-            <div class="visibility-box">
-                Another visible element
-            </div>
-        </div>
-
-        <p class="visibility-note">
-            The middle element is hidden, but its space is still reserved.
-        </p>
-    </div>
-
-</section>
-
-<!-- Day 14: Transitions, Transforms and Animations -->
-<section id="css-animations" class="section">
-
-    <h2>Today's CSS Lesson</h2>
-
-    <!-- Transition example -->
-    <div class="animation-card">
-        <h3>1. CSS Transition</h3>
-        <p>
-            Hover over the box to see how smoothly its color changes.
-        </p>
-
-        <div class="transition-box">
-            Hover over me!
-        </div>
-    </div>
-
-    <!-- Transform example -->
-    <div class="animation-card">
-        <h3>2. CSS Transform</h3>
-        <p>
-            Hover over the box to see it move and grow.
-        </p>
-
-        <div class="transform-box">
-            Hover over me!
-        </div>
-    </div>
-
-    <!-- Animation example -->
-    <div class="animation-card">
-        <h3>3. CSS Animation</h3>
-        <p>
-            This box moves automatically using CSS animation.
-        </p>
-
-        <div class="animation-area">
-            <div class="animated-box">
-                Day 14
-            </div>
-        </div>
-    </div>
-
-</section>
-
-<!-- Day 15: CSS Flexbox -->
-<section id="flexbox" class="section">
-
-    <h2>Today's CSS Lesson: Flexbox</h2>
-
-    <p>
-        Flexbox helps arrange elements inside a container.
-        Try hovering over the examples to see their styling.
-    </p>
-
-    <!-- Example 1: Flex Direction -->
-    <div class="flex-lesson-card">
-        <h3>1. Flex Direction</h3>
-        <p>Controls the direction of items.</p>
-
-        <div class="flex-demo direction-demo">
-            <div class="flex-item">One</div>
-            <div class="flex-item">Two</div>
-            <div class="flex-item">Three</div>
-        </div>
-    </div>
-
-    <!-- Example 2: Justify Content -->
-    <div class="flex-lesson-card">
-        <h3>2. Justify Content</h3>
-        <p>Controls spacing along the main axis.</p>
-
-        <div class="flex-demo justify-demo">
-            <div class="flex-item">One</div>
-            <div class="flex-item">Two</div>
-            <div class="flex-item">Three</div>
-        </div>
-    </div>
-
-    <!-- Example 3: Align Items -->
-    <div class="flex-lesson-card">
-        <h3>3. Align Items</h3>
-        <p>Aligns items along the cross axis.</p>
-
-        <div class="flex-demo align-demo">
-            <div class="flex-item">One</div>
-            <div class="flex-item tall-item">Two</div>
-            <div class="flex-item">Three</div>
-        </div>
-    </div>
-
-    <!-- Example 4: Flex Wrap -->
-    <div class="flex-lesson-card">
-        <h3>4. Flex Wrap</h3>
-        <p>Allows items to move onto another line.</p>
-
-        <div class="flex-demo wrap-demo">
-            <div class="flex-item">One</div>
-            <div class="flex-item">Two</div>
-            <div class="flex-item">Three</div>
-            <div class="flex-item">Four</div>
-            <div class="flex-item">Five</div>
-        </div>
-    </div>
-
-    <!-- Example 5: Flex Grow -->
-    <div class="flex-lesson-card">
-        <h3>5. Flex Grow</h3>
-        <p>Allows items to take up available space.</p>
-
-        <div class="flex-demo grow-demo">
-            <div class="flex-item">Normal</div>
-            <div class="flex-item grow-item">Grow</div>
-            <div class="flex-item">Normal</div>
-        </div>
-    </div>
-
-</section>
-
-<!-- Day 16: CSS Grid -->
-<section id="css-grid" class="section">
-
-    <h2>Today's CSS Lesson: CSS Grid</h2>
-
-    <p>
-        CSS Grid helps us arrange elements into rows and columns.
-    </p>
-
-    <!-- Example 1: Grid Columns -->
-    <div class="grid-lesson-card">
-        <h3>1. Grid Columns</h3>
-        <p>Creates three equal columns.</p>
-
-        <div class="grid-demo columns-demo">
-            <div class="grid-item">One</div>
-            <div class="grid-item">Two</div>
-            <div class="grid-item">Three</div>
-        </div>
-    </div>
-
-    <!-- Example 2: Grid Rows -->
-    <div class="grid-lesson-card">
-        <h3>2. Grid Rows</h3>
-        <p>Creates two rows.</p>
-
-        <div class="grid-demo rows-demo">
-            <div class="grid-item">One</div>
-            <div class="grid-item">Two</div>
-            <div class="grid-item">Three</div>
-            <div class="grid-item">Four</div>
-        </div>
-    </div>
-
-    <!-- Example 3: Fraction Unit -->
-    <div class="grid-lesson-card">
-        <h3>3. The Fraction Unit (fr)</h3>
-        <p>The middle column gets twice as much space.</p>
-
-        <div class="grid-demo fraction-demo">
-            <div class="grid-item">1fr</div>
-            <div class="grid-item">2fr</div>
-            <div class="grid-item">1fr</div>
-        </div>
-    </div>
-
-    <!-- Example 4: Repeat Function -->
-    <div class="grid-lesson-card">
-        <h3>4. The repeat() Function</h3>
-        <p>Creates four equal columns without repeating the same code.</p>
-
-        <div class="grid-demo repeat-demo">
-            <div class="grid-item">One</div>
-            <div class="grid-item">Two</div>
-            <div class="grid-item">Three</div>
-            <div class="grid-item">Four</div>
-        </div>
-    </div>
-
-    <!-- Example 5: Grid Gap -->
-    <div class="grid-lesson-card">
-        <h3>5. Grid Gap</h3>
-        <p>Controls the space between grid items.</p>
-
-        <div class="grid-demo gap-demo">
-            <div class="grid-item">One</div>
-            <div class="grid-item">Two</div>
-            <div class="grid-item">Three</div>
-            <div class="grid-item">Four</div>
-        </div>
-    </div>
-
-</section>
-<!-- Day 17: Advanced CSS Grid -->
-<section class="lesson-section">
-    <h2>Day 17: Advanced CSS Grid</h2>
-
-    <p>
-        Today I am learning how to control the size and
-        position of items inside a CSS Grid layout.
-    </p>
-
-    <h3>1. grid-column</h3>
-    <p>
-        This property controls how many columns an item
-        occupies.
-    </p>
-
-    <div class="advanced-grid">
-        <div class="grid-box wide-box">Wide item</div>
-        <div class="grid-box">Item 2</div>
-        <div class="grid-box">Item 3</div>
-        <div class="grid-box">Item 4</div>
-    </div>
-
-    <h3>2. grid-row</h3>
-    <p>
-        This property controls how many rows an item
-        occupies.
-    </p>
-
-    <h3>3. minmax()</h3>
-    <p>
-        This function sets a minimum and maximum size
-        for a grid column or row.
-    </p>
-
-    <h3>4. auto-fit</h3>
-    <p>
-        This keyword allows CSS Grid to fit as many columns
-        as possible into the available space.
-    </p>
-</section>
-<!-- Day 18: Responsive Design -->
-<section class="lesson-section">
-    <h2>Day 18: Responsive Web Design</h2>
-
-    <p>
-        Responsive design helps a website adjust to
-        different screen sizes.
-    </p>
-
-    <h3>Desktop Layout</h3>
-    <div class="responsive-demo">
-        <div class="demo-box">Box 1</div>
-        <div class="demo-box">Box 2</div>
-        <div class="demo-box">Box 3</div>
-    </div>
-
-    <h3>Why is responsive design important?</h3>
-    <ul>
-        <li>It makes websites work on mobile phones.</li>
-        <li>It improves the user experience.</li>
-        <li>It helps content fit different screen sizes.</li>
-    </ul>
-</section>
-    <!-- Day 19: CSS Variables -->
-<section class="lesson-section">
-    <h2>Day 19: CSS Variables</h2>
-
-    <p>
-        CSS variables help me reuse the same values
-        throughout my website.
-    </p>
-
-    <h3>Why use CSS variables?</h3>
-
-    <ul>
-        <li>They make CSS easier to maintain.</li>
-        <li>They help keep colors consistent.</li>
-        <li>They make changing styles faster.</li>
-    </ul>
-
-    <h3>My CSS variable examples</h3>
-
-    <div class="variable-demo">
-        <div class="variable-box">
-            Main Color
-        </div>
-
-        <div class="variable-box secondary-box">
-            Secondary Color
-        </div>
-
-        <div class="variable-box">
-            Reusable Style
-        </div>
-    </div>
-</section>
-    <!-- My Certificates -->
-<section class="certificate-section" id="certificates">
-
-    <h2>My Certificates</h2>
-
-    <p>My learning achievements</p>
-
-    <div class="certificate-card">
-
-        <img
-            src="codeliber-html-Kaleab_Wosinachew_.png"
-            alt="My HTML course certificate"
-            class="certificate-image"
-        >
-
-        <h3>HTML Course Completion</h3>
-
-        <p>Issued by: Codeliber</p>
-
-        <p>Date: November 2, 2026</p>
-
-    </div>
-
-</section>
-
-    <!-- Day 20: CSS Pseudo-elements -->
-<section class="lesson-section">
-
-    <h2 class="pseudo-title">
-        Day 20: CSS Pseudo-elements
-    </h2>
-
-    <p>
-        Pseudo-elements allow me to style specific parts
-        of elements and add decorative content using CSS.
-    </p>
-
-    <h3 class="before-example">
-        This heading uses ::before
-    </h3>
-
-    <h3 class="after-example">
-        This heading uses ::after
-    </h3>
-
-    <p class="highlight-text">
-        I am improving my CSS skills every day!
-    </p>
-
-</section>
-    <!-- Certificates and Achievements -->
-<section class="certificate-section" id="certificates">
-
-    <h2>Certificates & Achievements</h2>
-
-    <p>
-        Every certificate represents another step
-        in my journey of becoming a web developer.
-    </p>
-
-    <div class="certificate-card">
-
-        <img
-            src="html-certificate.png"
-            alt="My Codeliber HTML course certificate"
-            class="certificate-image"
-        >
-
-        <div class="certificate-info">
-
-            <h3>HTML Course Completion</h3>
+            <a href="#home" class="logo footer-logo">
+                KW<span>.</span>
+            </a>
 
             <p>
-                I successfully completed the HTML course
-                using the Learn HTML mobile application.
+                Designed & built by Kaleab Wosinach​​ew.
+                <br>
+                Learning today. Building tomorrow.
             </p>
 
-            <p><strong>Certificate Provider:</strong> Codeliber</p>
-
-            <p><strong>Date Issued:</strong> November 2, 2026</p>
-
-            <span class="achievement-label">
-                Completed
-            </span>
+            <a href="#home" class="back-top">
+                BACK TO TOP ↑
+            </a>
 
         </div>
 
-    </div>
+        <div class="footer-bottom container">
+            <span>© 2026 KALEAB WOSINACH​​EW</span>
+            <span>MADE WITH HTML & CSS</span>
+        </div>
 
-</section>
-    <!-- My Developer Goals -->
-<section class="goals-section" id="goals">
-
-    <h2>My Developer Goals</h2>
-
-    <p>
-        I am building my skills step by step
-        through practice and continuous learning.
-    </p>
-
-    <div class="goal-card">
-
-        <h3>Current Learning</h3>
-
-        <ul>
-            <li>HTML – Completed course</li>
-            <li>CSS – Currently learning</li>
-            <li>JavaScript – Planned next step</li>
-            <li>GitHub – Practicing project management</li>
-        </ul>
-
-    </div>
-
-    <p class="goal-message">
-        My goal is to become a skilled web developer
-        by learning, building, and improving every day.
-    </p>
-
-</section>
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 My Portfolio | Day 9 of My Learning Journey</p>
-        <a href="#home">Back to Top ↑</a>
     </footer>
 
 </body>
 </html>
-
-<!-- Day 10: What I learned -->
-<section id="day10" class="section">
-    <h2>What I Learned Today</h2>
-
-    <div class="lesson-container">
-
-        <article class="lesson-card">
-            <h3>CSS Variables</h3>
-            <p>
-                Learned how to store colors and reuse
-                them throughout my CSS.
-            </p>
-        </article>
-
-        <article class="lesson-card">
-            <h3>Pseudo-classes</h3>
-            <p>
-                Learned how to style elements when
-                users interact with them.
-            </p>
-        </article>
-
-        <article class="lesson-card">
-            <h3>Responsive Design</h3>
-            <p>
-                Practiced making website layouts
-                work on different screen sizes.
-            </p>
-        </article>
-
-    </div>
-</section>
-
-<!-- Day 11 -->
-<article class="journey-card">
-    <h3>Day 11</h3>
-    <p>
-        Learned CSS positioning: static, relative,
-        absolute, fixed, and sticky.
-    </p>
-</article>
-
-<!-- Day 12 -->
-<article class="journey-card">
-    <h3>Day 12</h3>
-    <p>
-        Learned about CSS z-index and stacking order.
-        Practiced controlling which elements appear in front.
-    </p>
-</article>
-
-<!-- Day 13 -->
-<article class="journey-card">
-    <h3>Day 13</h3>
-    <p>
-        Learned CSS overflow, opacity, and visibility.
-        Practiced controlling content and element appearance.
-    </p>
-</article>
-
-<!-- Day 14 -->
-<article class="journey-card">
-    <h3>Day 14</h3>
-    <p>
-        Learned CSS transitions, transforms, and animations.
-        Practiced creating smooth effects using CSS.
-    </p>
-</article>
-
-<!-- Day 15 -->
-<article class="journey-card">
-    <h3>Day 15</h3>
-    <p>
-        Practiced CSS Flexbox, including flex-direction,
-        justify-content, align-items, flex-wrap and flex-grow.
-    </p>
-</article>
-
-
-<!-- Day 16 -->
-<article class="journey-card">
-    <h3>Day 16</h3>
-    <p>
-        Learned CSS Grid, including columns, rows,
-        fractions, repeat(), and grid gaps.
-    </p>
-</article>
-
-<!-- Day 17 -->
-<div class="journey-card">
-    <h3>Day 17: Advanced CSS Grid</h3>
-    <p>
-        Today I learned how to control the position and size
-        of grid items using grid-column, grid-row, minmax(),
-        and auto-fit.
-    </p>
-</div>
-
-<!-- Day 18 -->
-<div class="journey-card">
-    <h3>Day 18: Responsive Design</h3>
-    <p>
-        Today I learned how to make websites responsive
-        using CSS media queries, flexible layouts,
-        and screen sizes.
-    </p>
-</div>
-<!-- Day 19 -->
-<div class="journey-card">
-    <h3>Day 19: CSS Variables</h3>
-    <p>
-        Today I learned how to create reusable CSS variables
-        for colors, spacing, borders, and other styles.
-    </p>
-</div>
-<!-- Day 20 -->
-<div class="journey-card">
-    <h3>Day 20: CSS Pseudo-elements</h3>
-
-    <p>
-        Today I learned how to use ::before and ::after
-        to add decorative content and improve website
-        design using CSS.
-    </p>
-</div>

@@ -1,1244 +1,1235 @@
 
-/* DAY 9 - PORTFOLIO CSS UPDATE */
+/* =====================================
+   KALEAB WOSINACH​​EW - DEVELOPER PORTFOLIO
+   HTML + CSS ONLY
+===================================== */
 
-/* 1. Basic settings for the whole website */
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f0f4f8;
-    color: #333333;
-    line-height: 1.6;
-}
-
-/* 2. Navigation bar */
-header {
-    background-color: #172554;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 18px 8%;
-}
-
-.logo {
-    color: white;
-}
-
-.nav-links {
-    display: flex;
-    gap: 25px;
-    list-style: none;
-}
-
-.nav-links a {
-    color: white;
-    text-decoration: none;
-    transition: color 0.3s;
-}
-
-.nav-links a:hover {
-    color: #38bdf8;
-}
-
-/* 3. Home section */
-.hero {
-    min-height: 75vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 60px 20px;
-    background: linear-gradient(135deg, #172554, #2563eb);
-    color: white;
-}
-
-.hero-content {
-    max-width: 700px;
-}
-
-.welcome {
-    color: #bae6fd;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
-}
-
-.hero h1 {
-    font-size: 42px;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    margin-bottom: 25px;
-}
-
-/* 4. Buttons */
-.main-button {
-    display: inline-block;
-    background-color: #38bdf8;
-    color: #172554;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: background-color 0.3s, transform 0.3s;
-}
-
-.main-button:hover {
-    background-color: white;
-    transform: translateY(-3px);
-}
-
-/* 5. General section settings */
-.section {
-    padding: 70px 8%;
-    text-align: center;
-}
-
-.section h2 {
-    color: #172554;
-    font-size: 30px;
-    margin-bottom: 30px;
-}
-
-#about p {
-    max-width: 750px;
-    margin: auto;
-}
-
-/* 6. Learning journey - CSS Grid */
-.journey-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.journey-card {
-    background-color: white;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #dbeafe;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.journey-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
-}
-
-.journey-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
-}
-
-/* 7. Skills - Flexbox */
-.skills-container {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.skill-card {
-    background-color: white;
-    padding: 25px;
-    border-radius: 12px;
-    width: 250px;
-    border-bottom: 4px solid #2563eb;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-}
-
-.skill-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
-}
-
-/* 8. Project cards */
-.projects-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.project-card {
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s;
-}
-
-.project-card:hover {
-    transform: translateY(-6px);
-}
-
-.project-card h3 {
-    color: #172554;
-    margin-bottom: 12px;
-}
-
-.project-card span {
-    display: inline-block;
-    background-color: #dbeafe;
-    color: #1d4ed8;
-    padding: 5px 12px;
-    border-radius: 20px;
-    margin-top: 15px;
-    font-size: 14px;
-}
-
-/* 9. Goals list */
-.goals-list {
-    max-width: 600px;
-    margin: auto;
-    text-align: left;
-    background-color: white;
-    padding: 25px 45px;
-    border-radius: 12px;
-}
-
-.goals-list li {
-    margin-bottom: 12px;
-}
-
-/* 10. FAQ section */
-details {
-    background-color: white;
-    padding: 18px;
-    margin: 12px auto;
-    max-width: 700px;
-    border-radius: 8px;
-    text-align: left;
-}
-
-summary {
-    cursor: pointer;
-    font-weight: bold;
-    color: #172554;
-}
-
-details p {
-    margin-top: 12px;
-}
-
-/* 11. Footer */
-footer {
-    background-color: #172554;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-footer a {
-    display: inline-block;
-    color: #38bdf8;
-    margin-top: 10px;
-    text-decoration: none;
-}
-
-/* 12. Responsive design for tablets and phones */
-@media (max-width: 900px) {
-    .journey-container,
-    .projects-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
-    }
-}
-
-@media (max-width: 600px) {
-    .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    .journey-container,
-    .projects-container {
-        grid-template-columns: 1fr;
-    }
-
-    .section {
-        padding: 45px 5%;
-    }
-}
-
-/* =================================
-   DAY 10 - CSS IMPROVEMENTS
-================================= */
 
 /* 1. CSS VARIABLES */
 
 :root {
-    --main-color: #172554;
-    --secondary-color: #2563eb;
-    --highlight-color: #38bdf8;
-    --card-background: white;
-    --main-text: #333333;
+    --black: #101010;
+    --white: #ffffff;
+    --orange: #ff7a18;
+    --light: #f5f4f0;
+    --gray: #777777;
+    --border: #deddd8;
+
+    --heading-font: 'Space Grotesk', sans-serif;
+    --body-font: 'DM Sans', sans-serif;
 }
 
-/* Now we can reuse these colors */
+
+/* 2. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
 body {
-    color: var(--main-text);
+    font-family: var(--body-font);
+    background: var(--white);
+    color: var(--black);
+    line-height: 1.6;
 }
 
-header,
-footer {
-    background-color: var(--main-color);
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-.section h2 {
-    color: var(--main-color);
+img {
+    max-width: 100%;
 }
 
-.journey-card h3,
-.skill-card h3 {
-    color: var(--secondary-color);
+.container {
+    width: min(1160px, 90%);
+    margin: 0 auto;
 }
 
-/* 2. Day 10 lesson cards */
+.section {
+    padding: 110px 0;
+}
 
-.lesson-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+
+/* 3. NAVIGATION */
+
+.header {
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+    background: var(--white);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 20px;
 }
 
-.lesson-card {
-    background-color: var(--card-background);
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #dbeafe;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s;
+.logo {
+    font-family: var(--heading-font);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -3px;
 }
 
-.lesson-card h3 {
-    color: var(--secondary-color);
-    margin-bottom: 12px;
+.logo span {
+    color: var(--orange);
 }
 
-.lesson-card:hover {
-    transform: translateY(-5px);
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
 }
 
-/* 3. Pseudo-class: first child */
-
-.journey-card:first-child {
-    border-top: 4px solid var(--highlight-color);
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+    transition: color 0.3s ease;
 }
 
-/* 4. Pseudo-class: last child */
-
-.journey-card:last-child {
-    border-bottom: 4px solid var(--highlight-color);
+.nav-links a:hover {
+    color: var(--orange);
 }
 
-/* 5. Focus effect for keyboard users */
-
-a:focus-visible {
-    outline: 3px solid var(--highlight-color);
-    outline-offset: 4px;
+.nav-contact {
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid var(--black);
+    padding: 11px 17px;
+    transition: 0.3s ease;
 }
 
-/* 6. Change selected text appearance */
-
-::selection {
-    background-color: var(--highlight-color);
-    color: var(--main-color);
+.nav-contact:hover {
+    background: var(--black);
+    color: var(--white);
 }
 
-/* 7. Responsive design for smaller screens */
 
-@media (max-width: 900px) {
-    .lesson-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
+/* 4. HERO */
 
-@media (max-width: 600px) {
-    .lesson-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* =================================
-   DAY 11 - CSS POSITIONING
-================================= */
-
-/* 1. Positioning lesson section */
-
-.position-description {
-    max-width: 650px;
-    margin: 0 auto 30px;
-}
-
-/* 2. Position cards using CSS Grid */
-
-.position-container {
+.hero {
+    min-height: 690px;
+    padding-top: 90px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    max-width: 1000px;
-    margin: auto;
-}
-
-/* 3. Common card styling */
-
-.position-card {
-    background-color: white;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #dbeafe;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s;
-}
-
-.position-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
-}
-
-/* 4. Hover effect */
-
-.position-card:hover {
-    transform: translateY(-5px);
-}
-
-/* 5. Relative positioning example */
-
-.relative-card {
-    position: relative;
-    top: 5px;
-    left: 5px;
-    border: 2px solid #38bdf8;
-}
-
-/* 6. Responsive layout */
-
-@media (max-width: 900px) {
-    .position-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .position-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* =================================
-   DAY 12 - CSS Z-INDEX
-================================= */
-
-/* Description */
-.z-description {
-    max-width: 650px;
-    margin: 0 auto 30px;
-}
-
-/* Parent container */
-.z-demo {
-    position: relative;
-    width: 100%;
-    max-width: 500px;
-    height: 280px;
-    margin: 30px auto;
-    background-color: #e2e8f0;
-    border: 2px dashed #94a3b8;
-    border-radius: 12px;
-}
-
-/* Common box styling */
-.z-box {
-    position: absolute;
-    width: 150px;
-    height: 120px;
-    display: flex;
+    grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
-    justify-content: center;
-    color: white;
-    font-weight: bold;
-    border-radius: 10px;
+    gap: 40px;
+    position: relative;
 }
 
-/* First box */
-.box-one {
-    background-color: #2563eb;
-    top: 30px;
-    left: 40px;
-    z-index: 1;
+.hero-content {
+    padding-bottom: 65px;
 }
 
-/* Second box */
-.box-two {
-    background-color: #16a34a;
-    top: 70px;
-    left: 120px;
-    z-index: 2;
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border: 1px solid var(--border);
+    padding: 9px 13px;
+    margin-bottom: 35px;
 }
 
-/* Third box */
-.box-three {
-    background-color: #dc2626;
-    top: 110px;
-    left: 200px;
-    z-index: 3;
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #24a36b;
+    border-radius: 50%;
 }
 
-/* Explanation */
-.z-note {
-    max-width: 650px;
-    margin: 20px auto;
-    color: #475569;
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
 }
 
-/* Responsive adjustment */
-@media (max-width: 600px) {
-    .z-demo {
-        height: 240px;
-    }
-
-    .z-box {
-        width: 120px;
-        height: 100px;
-    }
-
-    .box-one {
-        left: 10px;
-    }
-
-    .box-two {
-        left: 75px;
-    }
-
-    .box-three {
-        left: 140px;
-    }
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(55px, 7vw, 95px);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: -6px;
 }
 
-/* =================================
-   DAY 13 - OVERFLOW, OPACITY
-   AND VISIBILITY
-================================= */
-
-/* Common lesson cards */
-
-.effect-card {
-    background-color: white;
-    max-width: 750px;
-    margin: 25px auto;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    text-align: left;
+.hero h1 span {
+    display: block;
 }
 
-.effect-card h3 {
-    color: #2563eb;
-    margin-bottom: 12px;
+.orange-text {
+    color: var(--orange);
 }
 
-/* 1. OVERFLOW */
-
-.overflow-demo {
-    width: 100%;
-    height: 120px;
-    margin-top: 15px;
-    padding: 15px;
-    background-color: #dbeafe;
-    border: 2px solid #2563eb;
-    border-radius: 8px;
-
-    /* Adds a scrollbar when needed */
-    overflow: auto;
+.hero-description {
+    color: var(--gray);
+    max-width: 440px;
+    font-size: 15px;
+    margin-top: 25px;
 }
 
-/* Other overflow values:
-
-   overflow: visible;
-   overflow: hidden;
-   overflow: scroll;
-   overflow: auto;
-
-*/
-
-/* 2. OPACITY */
-
-.opacity-container {
+.hero-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 20px;
+    gap: 12px;
+    margin-top: 30px;
 }
 
-.opacity-box {
-    background-color: #2563eb;
-    color: white;
-    padding: 20px;
-    border-radius: 8px;
-    text-align: center;
-    flex: 1;
-    min-width: 130px;
+.button {
+    display: inline-block;
+    padding: 14px 22px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
 }
 
-.opacity-full {
-    opacity: 1;
+.button-dark {
+    background: var(--black);
+    color: var(--white);
 }
 
-.opacity-half {
-    opacity: 0.5;
+.button-dark:hover {
+    background: var(--orange);
 }
 
-.opacity-low {
-    opacity: 0.2;
+.button-light {
+    border: 1px solid var(--border);
 }
 
-/* 3. VISIBILITY */
-
-.visibility-demo {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 20px;
+.button-light:hover {
+    border-color: var(--black);
 }
 
-.visibility-box {
-    background-color: #16a34a;
-    color: white;
-    padding: 15px;
-    border-radius: 8px;
-}
-
-/* Hides the element but keeps its space */
-
-.hidden-box {
-    visibility: hidden;
-}
-
-.visibility-note {
-    margin-top: 15px;
-    color: #475569;
-    font-size: 14px;
-}
-
-/* 4. Responsive design */
-
-@media (max-width: 600px) {
-    .effect-card {
-        padding: 18px;
-    }
-
-    .opacity-box {
-        min-width: 100%;
-    }
-}
-
-/* =================================
-   DAY 14 - TRANSITIONS,
-   TRANSFORMS AND ANIMATIONS
-================================= */
-
-/* Common lesson cards */
-
-.animation-card {
-    max-width: 750px;
-    margin: 25px auto;
+.hero-visual {
+    min-height: 420px;
+    background: var(--black);
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
     padding: 25px;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    text-align: left;
-}
-
-.animation-card h3 {
-    color: #2563eb;
-    margin-bottom: 12px;
-}
-
-/* 1. CSS TRANSITION */
-
-.transition-box {
-    width: 180px;
-    padding: 20px;
-    margin: 25px auto;
-    background-color: #2563eb;
-    color: white;
-    text-align: center;
-    border-radius: 10px;
-
-    /* Makes the color change smooth */
-    transition: background-color 0.5s ease;
-}
-
-.transition-box:hover {
-    background-color: #16a34a;
-}
-
-/* 2. CSS TRANSFORM */
-
-.transform-box {
-    width: 180px;
-    padding: 20px;
-    margin: 25px auto;
-    background-color: #7c3aed;
-    color: white;
-    text-align: center;
-    border-radius: 10px;
-
-    transition: transform 0.4s ease;
-}
-
-.transform-box:hover {
-    transform: translateY(-10px) scale(1.1);
-}
-
-/* 3. CSS ANIMATION */
-
-.animation-area {
-    min-height: 120px;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 20px;
-    background-color: #e2e8f0;
-    border-radius: 10px;
-}
-
-.animated-box {
-    width: 110px;
-    padding: 20px 10px;
-    background-color: #dc2626;
-    color: white;
-    text-align: center;
-    border-radius: 10px;
-
-    /* Runs the animation repeatedly */
-    animation: moveBox 2s ease-in-out infinite alternate;
-}
-
-/* Animation steps */
-
-@keyframes moveBox {
-    from {
-        transform: translateX(-60px);
-    }
-
-    to {
-        transform: translateX(60px);
-    }
-}
-
-/* 4. Responsive design */
-
-@media (max-width: 600px) {
-    .animation-card {
-        padding: 18px;
-    }
-
-    .transition-box,
-    .transform-box {
-        max-width: 100%;
-    }
-}
-
-/* 5. Respect reduced-motion preferences */
-
-@media (prefers-reduced-motion: reduce) {
-    .animated-box {
-        animation: none;
-    }
-
-    .transition-box,
-    .transform-box {
-        transition: none;
-    }
-}
-
-
-/* =================================
-   DAY 15 - CSS FLEXBOX
-================================= */
-
-/* Common lesson cards */
-
-.flex-lesson-card {
-    max-width: 800px;
-    margin: 25px auto;
-    padding: 25px;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    text-align: left;
-}
-
-.flex-lesson-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
-}
-
-/* Common Flexbox container */
-
-.flex-demo {
-    display: flex;
-    min-height: 120px;
-    padding: 15px;
-    margin-top: 20px;
-    gap: 10px;
-    background-color: #e2e8f0;
-    border-radius: 10px;
-}
-
-/* Common items */
-
-.flex-item {
-    background-color: #2563eb;
-    color: white;
-    padding: 15px;
-    border-radius: 8px;
-    text-align: center;
-}
-
-/* 1. FLEX DIRECTION */
-
-.direction-demo {
-    flex-direction: row;
-}
-
-/* 2. JUSTIFY CONTENT */
-
-.justify-demo {
+    flex-direction: column;
     justify-content: space-between;
 }
 
-/* 3. ALIGN ITEMS */
+.visual-top,
+.visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
 
-.align-demo {
+.visual-center {
+    position: relative;
+    height: 230px;
+    display: flex;
     align-items: center;
+    justify-content: center;
+    font-family: var(--heading-font);
+    font-size: 190px;
+    font-weight: 800;
+    letter-spacing: -40px;
+    line-height: 1;
 }
 
-.tall-item {
-    padding-top: 30px;
-    padding-bottom: 30px;
+.visual-k {
+    color: var(--orange);
+    z-index: 2;
 }
 
-/* 4. FLEX WRAP */
-
-.wrap-demo {
-    flex-wrap: wrap;
+.visual-w {
+    color: #ffffff;
+    opacity: 0.9;
+    margin-left: -15px;
 }
 
-/* 5. FLEX GROW */
-
-.grow-demo {
-    align-items: center;
+.visual-number {
+    position: absolute;
+    right: 20px;
+    bottom: 70px;
+    font-size: 110px;
+    font-weight: 800;
+    color: #ffffff;
+    opacity: 0.05;
 }
 
-.grow-item {
-    flex-grow: 1;
-    background-color: #16a34a;
+.hero-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
 }
 
-/* Hover effect */
 
-.flex-item:hover {
-    background-color: #7c3aed;
-    transition: background-color 0.3s;
+/* 5. INTRODUCTION */
+
+.intro-section {
+    background: var(--light);
+    padding: 100px 0;
 }
 
-/* Mobile layout */
-
-@media (max-width: 600px) {
-    .flex-lesson-card {
-        padding: 18px;
-    }
-
-    .flex-demo {
-        flex-wrap: wrap;
-    }
-
-    .flex-item {
-        padding: 12px;
-    }
-}
-
-/* =================================
-   DAY 16 - CSS GRID
-================================= */
-
-/* Common lesson cards */
-
-.grid-lesson-card {
-    max-width: 800px;
-    margin: 25px auto;
-    padding: 25px;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    text-align: left;
-}
-
-.grid-lesson-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
-}
-
-/* Common Grid container */
-
-.grid-demo {
-    display: grid;
-    margin-top: 20px;
-    padding: 15px;
-    background-color: #e2e8f0;
-    border-radius: 10px;
-}
-
-/* Common Grid items */
-
-.grid-item {
-    background-color: #2563eb;
-    color: white;
-    padding: 20px 10px;
-    border-radius: 8px;
+.intro-content {
     text-align: center;
+    max-width: 850px;
 }
 
-/* 1. GRID COLUMNS */
-
-.columns-demo {
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 10px;
+.section-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--orange);
 }
 
-/* 2. GRID ROWS */
-
-.rows-demo {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: 80px 80px;
-    gap: 10px;
+.intro-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.1;
+    margin: 25px 0;
+    letter-spacing: -3px;
 }
 
-/* 3. FRACTION UNIT */
-
-.fraction-demo {
-    grid-template-columns: 1fr 2fr 1fr;
-    gap: 10px;
+.intro-content h2 span {
+    display: block;
+    color: var(--orange);
 }
 
-/* 4. REPEAT FUNCTION */
+.intro-content > p:last-child {
+    color: var(--gray);
+    max-width: 600px;
+    margin: auto;
+}
 
-.repeat-demo {
+
+/* 6. SECTION HEADINGS */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+    gap: 15px;
+}
+
+.section-number {
+    color: var(--gray);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.section-title {
+    font-family: var(--heading-font);
+    font-size: clamp(35px, 5vw, 60px);
+    letter-spacing: -3px;
+    line-height: 1.1;
+    margin: 35px 0 15px;
+}
+
+.section-title span {
+    color: var(--orange);
+}
+
+.section-description {
+    color: var(--gray);
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+
+/* 7. ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    padding-top: 65px;
+}
+
+.about-title h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.08;
+    letter-spacing: -4px;
+}
+
+.about-title h2 span {
+    color: var(--orange);
+    display: block;
+}
+
+.about-description p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.about-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    border-top: 1px solid var(--border);
+    margin-top: 35px;
+    padding-top: 25px;
+}
+
+.about-facts div {
+    display: flex;
+    flex-direction: column;
+}
+
+.about-facts strong {
+    font-family: var(--heading-font);
+    font-size: 35px;
+}
+
+.about-facts span {
+    font-size: 9px;
+    color: var(--gray);
+    font-weight: 700;
+}
+
+
+/* 8. SKILLS */
+
+.dark-section {
+    background: var(--black);
+    color: var(--white);
+    padding: 100px 0;
+}
+
+.dark-heading {
+    border-color: #383838;
+}
+
+.dark-heading .section-number {
+    color: #999;
+}
+
+.large-heading {
+    font-family: var(--heading-font);
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1;
+    letter-spacing: -5px;
+    margin: 55px 0;
+}
+
+.large-heading span {
+    color: var(--orange);
+    display: block;
+}
+
+.skills-grid {
+    display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    border-top: 1px solid #444;
+    border-left: 1px solid #444;
 }
 
-/* 5. GRID GAP */
+.skill-card {
+    padding: 25px 20px;
+    border-right: 1px solid #444;
+    border-bottom: 1px solid #444;
+    min-height: 245px;
+    transition: background 0.3s ease;
+}
 
-.gap-demo {
-    grid-template-columns: repeat(2, 1fr);
+.skill-card:hover {
+    background: #1e1e1e;
+}
+
+.skill-number {
+    color: var(--orange);
+    font-size: 11px;
+}
+
+.skill-card h3 {
+    font-family: var(--heading-font);
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.skill-card p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 10px 0 20px;
+}
+
+.skill-status {
+    font-size: 9px;
+    color: var(--orange);
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.future-note {
+    margin-top: 35px;
+    padding: 25px;
+    border: 1px solid #444;
+}
+
+.future-note span {
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.future-note h3 {
+    font-family: var(--heading-font);
+    font-size: clamp(20px, 3vw, 30px);
+    margin-top: 10px;
+}
+
+
+/* 9. LEARNING JOURNEY */
+
+.journey-highlight {
+    background: var(--light);
+    padding: 35px;
+    margin: 40px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 25px;
 }
 
-/* Hover effect */
-
-.grid-item:hover {
-    background-color: #7c3aed;
-    transition: background-color 0.3s;
+.journey-tag {
+    font-size: 10px;
+    color: var(--orange);
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
-/* Responsive design */
-
-@media (max-width: 600px) {
-    .grid-lesson-card {
-        padding: 18px;
-    }
-
-    .repeat-demo {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .grid-item {
-        padding: 15px 8px;
-    }
-}
-/* Day 17: Advanced CSS Grid */
-
-/* Grid example */
-.advanced-grid {
-    display: grid;
-
-    /* Create 3 equal columns */
-    grid-template-columns: repeat(3, 1fr);
-
-    gap: 10px;
-    margin: 20px 0;
-}
-
-/* Style each grid item */
-.grid-box {
-    background-color: #dceeff;
-    color: #222;
-    padding: 20px;
-    text-align: center;
-    border: 1px solid #888;
-    border-radius: 8px;
-}
-
-/* Make this item take 2 columns */
-.wide-box {
-    grid-column: span 2;
-}
-
-/* Make this item take 2 rows */
-.tall-box {
-    grid-row: span 2;
-}
-
-/* Responsive grid using minmax() and auto-fit */
-.responsive-grid {
-    display: grid;
-
-    /* Columns are at least 150px and can grow */
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(150px, 1fr)
-    );
-
-    gap: 15px;
-    margin: 20px 0;
-}
-/* Day 18: Responsive Design */
-
-/* Flexible demo layout */
-.responsive-demo {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    margin: 20px 0;
-}
-
-.demo-box {
-    background-color: #dceeff;
-    padding: 25px;
-    text-align: center;
-    border: 1px solid #888;
-    border-radius: 8px;
-}
-
-/* Tablet screens */
-@media (max-width: 768px) {
-    .responsive-demo {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Mobile screens */
-@media (max-width: 600px) {
-    .responsive-demo {
-        grid-template-columns: 1fr;
-    }
-
-    body {
-        padding: 10px;
-    }
-
-    h1 {
-        font-size: 25px;
-    }
-}
-/* Day 19: CSS Variables */
-
-/* Define reusable values */
-:root {
-    --main-color: #2563eb;
-    --secondary-color: #16a34a;
-    --text-color: #333333;
-    --background-color: #f0f4f8;
-    --box-padding: 20px;
-    --box-radius: 10px;
-}
-
-/* Use the variables */
-.variable-demo {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin: 20px 0;
-}
-
-.variable-box {
-    background-color: var(--main-color);
-    color: white;
-    padding: var(--box-padding);
-    border-radius: var(--box-radius);
-    text-align: center;
-}
-
-/* Use another variable */
-.secondary-box {
-    background-color: var(--secondary-color);
-}
-/* Certificate Section */
-
-.certificate-section {
-    padding: 30px 15px;
-    text-align: center;
-}
-
-.certificate-card {
-    max-width: 750px;
-    margin: 25px auto;
-    padding: 15px;
-    background-color: white;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-}
-
-.certificate-image {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 8px;
-}
-
-.certificate-card h3 {
-    margin-top: 15px;
-    color: #2563eb;
-}
-/* Day 20: CSS Pseudo-elements */
-
-/* Add a star before the heading */
-.before-example::before {
-    content: "★ ";
-    color: orange;
-}
-
-/* Add an arrow after the heading */
-.after-example::after {
-    content: " →";
-    color: blue;
-}
-
-/* Add a line below the title */
-.pseudo-title::after {
-    content: "";
-    display: block;
-    width: 100px;
-    height: 4px;
-    background-color: orange;
-    margin: 10px auto;
-    border-radius: 5px;
-}
-
-/* Highlight text using pseudo-elements */
-.highlight-text::before {
-    content: "“";
-    color: blue;
-    font-size: 25px;
-}
-
-.highlight-text::after {
-    content: "”";
-    color: blue;
-    font-size: 25px;
-}
-/* Certificate and Achievements Section */
-
-.certificate-section,
-.goals-section {
-    padding: 40px 20px;
-    text-align: center;
-}
-
-.certificate-card {
-    max-width: 800px;
-    margin: 25px auto;
-    padding: 20px;
-    background-color: white;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
-.certificate-image {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 8px;
-}
-
-.certificate-info {
-    padding: 15px;
-    color: #333;
-}
-
-.achievement-label {
-    display: inline-block;
-    background-color: #dcfce7;
-    color: #166534;
-    padding: 7px 15px;
-    border-radius: 20px;
-    margin-top: 10px;
-    font-weight: bold;
-}
-
-/* Developer Goals Section */
-
-.goal-card {
-    max-width: 600px;
-    margin: 25px auto;
-    padding: 20px;
-    background-color: #f0f4f8;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    text-align: left;
-}
-
-.goal-card li {
+.journey-highlight h3 {
+    font-family: var(--heading-font);
+    font-size: 30px;
     margin: 12px 0;
 }
 
-.goal-message {
-    font-weight: bold;
-    margin-top: 20px;
+.journey-highlight p {
+    color: var(--gray);
+    font-size: 14px;
 }
 
-/* Mobile Responsive Design */
+.journey-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 120px;
+}
 
-@media (max-width: 600px) {
-    .certificate-card {
-        padding: 10px;
+.journey-count strong {
+    font-family: var(--heading-font);
+    font-size: 80px;
+    line-height: 1;
+    color: var(--orange);
+}
+
+.journey-count span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.timeline {
+    border-left: 1px solid var(--border);
+    margin-left: 10px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+    gap: 25px;
+    padding: 25px 0 25px 30px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    width: 11px;
+    height: 11px;
+    background: var(--orange);
+    border: 4px solid white;
+    border-radius: 50%;
+    position: absolute;
+    left: -8px;
+    top: 30px;
+}
+
+.timeline-date {
+    font-size: 10px;
+    color: var(--orange);
+    font-weight: 800;
+}
+
+.timeline-item h3 {
+    font-family: var(--heading-font);
+    font-size: 19px;
+}
+
+.timeline-item p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 7px;
+    max-width: 500px;
+}
+
+.timeline-status {
+    font-size: 9px;
+    font-weight: 800;
+    align-self: center;
+    color: #777;
+}
+
+
+/* 10. PROJECTS */
+
+.projects-section {
+    background: var(--light);
+    padding: 100px 0;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.project-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+}
+
+.project-image {
+    min-height: 320px;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.portfolio-art {
+    background: var(--black);
+    color: var(--white);
+}
+
+.art-label,
+.art-footer {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.art-title {
+    font-family: var(--heading-font);
+    font-size: clamp(60px, 7vw, 90px);
+    font-weight: 800;
+    line-height: 0.85;
+    letter-spacing: -6px;
+    color: var(--orange);
+}
+
+.city-art {
+    background: #e7d9c5;
+    color: var(--black);
+}
+
+.city-title {
+    font-family: var(--heading-font);
+    font-size: clamp(60px, 7vw, 90px);
+    font-weight: 800;
+    line-height: 0.85;
+    letter-spacing: -5px;
+    z-index: 2;
+}
+
+.city-subtitle {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.city-decoration {
+    position: absolute;
+    font-size: 260px;
+    font-family: var(--heading-font);
+    font-weight: 800;
+    color: var(--orange);
+    opacity: 0.2;
+    right: -15px;
+    bottom: -60px;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    color: var(--gray);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.project-info h3 {
+    font-family: var(--heading-font);
+    font-size: 24px;
+    margin: 20px 0 10px;
+}
+
+.project-info p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.project-tags span {
+    font-size: 9px;
+    font-weight: 800;
+    padding: 7px 10px;
+    background: var(--light);
+}
+
+.project-link {
+    display: inline-block;
+    border-bottom: 1px solid var(--orange);
+    padding-bottom: 5px;
+    font-size: 10px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+
+/* 11. CERTIFICATES */
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.certificate-card {
+    border: 1px solid var(--border);
+    background: var(--white);
+    overflow: hidden;
+}
+
+.certificate-image {
+    position: relative;
+    background: #f3f3f3;
+    padding: 15px;
+}
+
+.certificate-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.certificate-image img:hover {
+    transform: scale(1.02);
+}
+
+.certificate-index {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    background: var(--black);
+    color: var(--white);
+    padding: 8px 12px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.certificate-info {
+    padding: 25px;
+}
+
+.certificate-type {
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.certificate-info h3 {
+    font-family: var(--heading-font);
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.certificate-info > p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.certificate-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+}
+
+.certificate-details span {
+    color: var(--gray);
+    font-weight: 700;
+}
+
+.certificate-details strong {
+    text-align: right;
+}
+
+.certificate-link {
+    display: block;
+    margin-top: 20px;
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* 12. GOALS */
+
+.goals-section {
+    background: var(--orange);
+    color: var(--black);
+    padding: 110px 0;
+}
+
+.goals-content {
+    text-align: center;
+    max-width: 900px;
+}
+
+.goals-section .section-label {
+    color: var(--black);
+}
+
+.goals-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 7vw, 85px);
+    line-height: 1;
+    letter-spacing: -5px;
+    margin: 30px 0;
+}
+
+.goals-content h2 span {
+    display: block;
+    color: var(--white);
+}
+
+.goals-content p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 15px;
+}
+
+.button-orange {
+    background: var(--black);
+    color: var(--white);
+    margin-top: 30px;
+}
+
+.button-orange:hover {
+    background: var(--white);
+    color: var(--black);
+}
+
+
+/* 13. CONTACT */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-title {
+    font-family: var(--heading-font);
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1;
+    letter-spacing: -5px;
+    margin: 50px 0 20px;
+}
+
+.contact-title span {
+    display: block;
+    color: var(--orange);
+}
+
+.contact-section > p {
+    max-width: 500px;
+    color: var(--gray);
+    margin: auto;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.contact-links a {
+    border: 1px solid var(--border);
+    padding: 15px 22px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+
+.contact-links a:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+
+/* 14. FOOTER */
+
+.footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 45px 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding-bottom: 35px;
+}
+
+.footer-logo span {
+    color: var(--orange);
+}
+
+.footer-content p {
+    color: #aaa;
+    font-size: 12px;
+    text-align: center;
+}
+
+.back-top {
+    font-size: 10px;
+    font-weight: 800;
+    border-bottom: 1px solid var(--orange);
+    padding-bottom: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #999;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* 15. RESPONSIVE DESIGN - TABLETS */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
     }
 
-    .certificate-info {
-        padding: 10px;
+    .nav-links a {
+        font-size: 10px;
     }
 
-    .certificate-section,
+    .hero {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 20px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 80px 1fr;
+    }
+
+    .timeline-status {
+        grid-column: 2;
+    }
+}
+
+
+/* 16. RESPONSIVE DESIGN - MOBILE */
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .nav-contact {
+        padding: 8px 10px;
+        font-size: 10px;
+    }
+
+    .nav-links {
+        width: 100%;
+        order: 3;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+        padding: 10px 0;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 65px;
+        min-height: auto;
+        padding-bottom: 75px;
+    }
+
+    .hero-content {
+        padding-bottom: 10px;
+    }
+
+    .hero h1 {
+        font-size: clamp(53px, 15vw, 78px);
+        letter-spacing: -4px;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+    }
+
+    .visual-center {
+        font-size: 150px;
+    }
+
+    .hero-footer {
+        bottom: 20px;
+    }
+
+    .intro-section {
+        padding: 75px 0;
+    }
+
+    .intro-content h2 {
+        font-size: 42px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-top: 40px;
+    }
+
+    .about-title h2 {
+        font-size: 48px;
+    }
+
+    .about-facts {
+        gap: 8px;
+    }
+
+    .about-facts strong {
+        font-size: 29px;
+    }
+
+    .about-facts span {
+        font-size: 8px;
+    }
+
+    .dark-section {
+        padding: 75px 0;
+    }
+
+    .large-heading {
+        font-size: 52px;
+        letter-spacing: -3px;
+        margin: 40px 0;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .skill-card {
+        min-height: 230px;
+        padding: 18px 12px;
+    }
+
+    .skill-card h3 {
+        font-size: 20px;
+    }
+
+    .journey-highlight {
+        padding: 22px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .journey-count {
+        align-items: flex-start;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-left: 22px;
+    }
+
+    .timeline-status {
+        grid-column: auto;
+    }
+
+    .projects-section {
+        padding: 75px 0;
+    }
+
+    .projects-grid,
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        min-height: 280px;
+    }
+
+    .certificate-info h3 {
+        font-size: 22px;
+    }
+
     .goals-section {
-        padding: 25px 10px;
+        padding: 80px 0;
     }
+
+    .goals-content h2 {
+        font-size: 47px;
+        letter-spacing: -3px;
+    }
+
+    .contact-title {
+        font-size: 49px;
+        letter-spacing: -3px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+
+/* 17. SMALL PHONES */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-facts {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .project-image {
+        min-height: 240px;
+    }
+
+}
+
+
+/* 18. ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
 }
